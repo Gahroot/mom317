@@ -4,8 +4,8 @@ slug: partner-snoring-wakes-me-up-menopause
 description: Partner snoring wakes you during menopause? Explore kind conversations, practical sleeping arrangements, and when to discuss snoring or sleep with a clinician.
 date: 2026-12-06
 updated: 2026-12-06
-status: draft
-approved_by:
+status: approved
+approved_by: auto-review (3:17 engine)
 primary_keyword: partner snoring wakes me up menopause
 secondary_keywords:
   - partner snoring during menopause
