@@ -114,7 +114,7 @@ These are personal suggestions about logistics. Choose the parts that fit your h
 
 The NHS includes side sleeping among its suggestions for reducing snoring.[^1] It also suggests considering earplugs for the partner whose sleep is affected.[^1]
 
-I’d treat any earplug purchase as optional and agree on a spending limit before shopping. You are allowed to dislike wearing them. You are also allowed to prefer a different room. The decision belongs in a shared conversation, rather than an assumption that you will buy and wear whatever is suggested.
+I’d keep any earplug purchase optional and agree on a spending limit before shopping. You are allowed to dislike wearing them. You are also allowed to prefer a different room. The decision belongs in a shared conversation, rather than an assumption that you will buy and wear whatever is suggested.
 
 I’d resist ordering a drawerful of gadgets during a frustrated night. First, agree on the immediate arrangement and who will follow through on the next step.
 
@@ -152,9 +152,7 @@ I wouldn’t make agreeing to another sleeping space conditional on getting an a
 
 ## What if I’m still awake after the snoring stops?
 
-That is the point where I’d turn to our [return-to-sleep article]({{RETURN_TO_SLEEP_ARTICLE_URL}}) rather than give you another version of the same instructions here.
-
-<!-- Editorial: the existing return-to-sleep article URL could not be verified. Replace the marked URL placeholder before publishing. -->
+If you’re still awake after your partner has quietened down, I’d leave any further discussion about the room arrangement until morning.
 
 For this article, my suggestion is to keep the household decision simple. If you’ve agreed that either person can change rooms, you don’t need to renegotiate that agreement in the dark.
 
