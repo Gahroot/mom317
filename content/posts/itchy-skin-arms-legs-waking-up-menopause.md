@@ -4,8 +4,8 @@ slug: itchy-skin-arms-legs-waking-up-menopause
 description: Itchy arms or legs keeping you awake during menopause? Explore possible causes, gentle skin care, and when persistent or widespread itching needs assessment.
 date: 2026-12-20
 updated: 2026-12-20
-status: draft
-approved_by:
+status: approved
+approved_by: auto-review (3:17 engine)
 primary_keyword: itchy skin on arms and legs waking me up menopause
 secondary_keywords:
   - itchy skin at night menopause
