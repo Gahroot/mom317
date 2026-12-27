@@ -4,8 +4,8 @@ slug: night-waking-after-ovary-removal-surgical-menopause
 description: Waking at night after ovary removal? Learn how surgical menopause differs from hysterectomy alone, and what to discuss with your surgical or menopause team.
 date: 2026-12-27
 updated: 2026-12-27
-status: draft
-approved_by:
+status: approved
+approved_by: auto-review (3:17 engine)
 primary_keyword: night waking after ovary removal surgical menopause
 secondary_keywords:
   - surgical menopause insomnia
