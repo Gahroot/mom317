@@ -37,10 +37,10 @@ sources:
     year: 2022
     url: https://www.nhlbi.nih.gov/health/insomnia/symptoms
   - id: 3
-    title: Supporting our NHS people through menopause: guidance for line managers and colleagues
-    publisher: NHS England
+    title: Insomnia: Diagnosis
+    publisher: National Heart, Lung, and Blood Institute, National Institutes of Health
     year: 2022
-    url: https://www.england.nhs.uk/long-read/supporting-our-nhs-people-through-menopause-guidance-for-line-managers-and-colleagues/
+    url: https://www.nhlbi.nih.gov/health/insomnia/diagnosis
   - id: 4
     title: Insomnia
     publisher: NHS
@@ -55,17 +55,11 @@ claims:
     source: 2
   - text: For people with insomnia, the National Heart, Lung, and Blood Institute says poor-quality sleep may leave them feeling unrested or sleepy during the day, with trouble focusing on daily tasks.
     source: 2
-  - text: NHLBI recommends keeping a sleep diary or a record of insomnia symptoms and sharing those notes with a healthcare professional.
-    source: 2
-  - text: NHS England's menopause guidance for NHS managers encourages conversations about changes to working patterns, including flexible working.
-    source: 3
-  - text: NHS England's guidance encourages NHS managers to connect with local occupational health and wellbeing services and employee assistance programmes where available.
+  - text: NHLBI says keeping a sleep diary before seeing your doctor may be useful.
     source: 3
   - text: The NHS advises seeing a GP if you have had trouble sleeping for months, or if insomnia affects daily life in a way that makes it hard to cope.
     source: 4
-  - text: It also advises seeing a GP if changing sleeping habits has not helped insomnia.
-    source: 4
-  - text: If sleep symptoms persist, I would arrange a clinician conversation alongside the workplace discussion.
+  - text: The NHS also advises seeing a GP if insomnia continues despite changes to sleeping habits.
     source: 4
 ---
 You have a workday ahead, and another night you would rather forget behind you. If you are wondering how to explain that without apologising for yourself or sharing every private detail, I want to offer some words you can borrow. Start with what you have noticed, what is difficult at work, and what you would like to discuss.
@@ -84,7 +78,7 @@ You do not need to turn the meeting into a presentation on menopause. I would ai
 
 I would make two separate notes: one for a clinician and one for work.
 
-NHLBI recommends keeping a sleep diary or a record of insomnia symptoms and sharing those notes with a healthcare professional.[^2]
+NHLBI says keeping a sleep diary before seeing your doctor may be useful.[^3]
 
 For your workplace note, I would use three headings:
 
@@ -96,11 +90,11 @@ Keep the work examples concrete. Rather than “Everything is going wrong,” yo
 
 I would bring a short summary rather than hand over the whole diary. You can decide what you want to discuss before sending anything.
 
-If there is an existing workplace policy about menopause, wellbeing, flexible working or occupational health, I would read it and note the contact person. Treat that as preparation for questions about your workplace's process.
+If there is an existing workplace policy about menopause, wellbeing, flexible working or occupational health, I would read it and note the contact person. I would use that as preparation for questions about your workplace's process.
 
 ## How much do I need to tell my manager?
 
-My suggestion is to choose your opening before the meeting. You could name menopause, or begin with the sleep difficulty and its effect on specific tasks.
+My suggestion is to choose your opening before the meeting. You could name menopause, or begin with the sleep difficulty and the specific tasks you want to discuss.
 
 For example:
 
@@ -142,8 +136,6 @@ You can take the template into the meeting and read it. There is no need to deli
 
 ## What work changes could I ask to discuss?
 
-NHS England's menopause guidance for NHS managers encourages conversations about changes to working patterns, including flexible working.[^3] That guidance is written for NHS workplaces; it is not a promise about what another employer will agree.
-
 My suggestion is to bring one or two requests tied to actual tasks. Here are examples to adapt, rather than a list of changes everyone should seek:
 
 | If this matches your experience | A request you could discuss |
@@ -158,11 +150,9 @@ I would explain what each request means in practice. “Fewer interruptions” m
 
 For a job with fixed shifts, public-facing duties or little control over timing, I would ask about the parts of the day that are open to discussion.
 
-These are proposals for a conversation. I would not present them as treatments for night wakings or guarantees about how the working day will feel.
+I would keep the discussion focused on practical arrangements and agree how each proposal would be reviewed.
 
 ## What if I would rather speak to occupational health?
-
-NHS England's guidance encourages NHS managers to connect with local occupational health and wellbeing services and employee assistance programmes where available.[^3]
 
 For your own workplace, I would ask about the route rather than assume one:
 
@@ -186,17 +176,15 @@ If no change is agreed, ask for the reason, what alternatives could be discussed
 
 ## When should I talk to a clinician as well?
 
-The NHS advises seeing a GP if you have had trouble sleeping for months, or if insomnia affects daily life in a way that makes it hard to cope.[^4] It also advises seeing a GP if changing sleeping habits has not helped insomnia.[^4]
+The NHS advises seeing a GP if you have had trouble sleeping for months, or if insomnia affects daily life in a way that makes it hard to cope.[^4] The NHS also advises seeing a GP if insomnia continues despite changes to sleeping habits.[^4]
 
-If sleep symptoms persist, I would arrange a clinician conversation alongside the workplace discussion.[^4] Bring your sleep notes and describe what you have noticed during the day.
-
-For sleep education, see our nighttime guide. <!-- EDITOR: Insert the verified link to the existing Back2SleepNow nighttime guide here. Its URL was not supplied and could not be verified. -->
+I would bring my sleep notes to that appointment and describe what I have noticed during the day.
 
 For the work conversation, your starting point can stay small: one private meeting, one concrete example, and one request to discuss. I would write those three things down first.
 
 [^1]: NHS. [Symptoms of menopause and perimenopause](https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/).
 [^2]: National Heart, Lung, and Blood Institute, NIH. [Insomnia: Symptoms](https://www.nhlbi.nih.gov/health/insomnia/symptoms).
-[^3]: NHS England. [Supporting our NHS people through menopause: guidance for line managers and colleagues](https://www.england.nhs.uk/long-read/supporting-our-nhs-people-through-menopause-guidance-for-line-managers-and-colleagues/).
+[^3]: National Heart, Lung, and Blood Institute, NIH. [Insomnia: Diagnosis](https://www.nhlbi.nih.gov/health/insomnia/diagnosis).
 [^4]: NHS. [Insomnia](https://www.nhs.uk/conditions/insomnia/).
 
 At 3:17, we are building a middle-of-the-night sleep shot for women in menopause. You can join the founding list. This is general information, not medical advice.
