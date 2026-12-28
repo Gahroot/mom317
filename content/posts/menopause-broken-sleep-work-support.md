@@ -4,8 +4,8 @@ slug: menopause-broken-sleep-work-support
 description: Looking for menopause broken sleep work support? Use a practical manager conversation template to describe work difficulties and discuss possible changes.
 date: 2026-12-28
 updated: 2026-12-28
-status: draft
-approved_by:
+status: approved
+approved_by: auto-review (3:17 engine)
 primary_keyword: menopause broken sleep work support
 secondary_keywords:
   - menopause night wakings and work
